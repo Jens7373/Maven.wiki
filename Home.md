@@ -1,0 +1,1 @@
+Dette projekt er en del af 1. workshop i objekt orienteret programmering på første semester.
